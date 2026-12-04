@@ -19,4 +19,4 @@ This index covers recursive self-improvement (RSI), self-evolution, and agent ha
 | [VidHarness](https://arxiv.org/abs/2609.38413) · _Abstract_ | Long-video question answering under frame budgets | Executable video harnesses around a frozen vision-language model |
 | [VideoResearcher](https://arxiv.org/abs/2609.19664) · _Abstract_ | Long-video understanding | A reusable toolbox of executable video tools, with frozen model weights |
 
-[Paper list and project links](README.md#papers) · [BibTeX](references.bib)
+[Paper list and project links](README.md#papers)

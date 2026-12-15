@@ -1,7 +1,62 @@
-# Awesome Video-RSI [![Awesome](https://raw.githubusercontent.com/sindresorhus/awesome/main/media/badge.svg)](https://github.com/sindresorhus/awesome)
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner-light.webp" width="100%" alt="Awesome Video-RSI — Self-Improvement in Video Understanding">
+  </picture>
+</h1>
 
-A curated list of papers on self-improvement in video understanding. We focus on how video-language models and agents use feedback to update model weights, reasoning workflows, memory, tools, and skills.
+<p align="center">
+  <a href="https://github.com/sindresorhus/awesome"><img src="https://raw.githubusercontent.com/sindresorhus/awesome/main/media/badge.svg" alt="Awesome" height="20"></a>
+  <a href="papers.md"><img src="https://img.shields.io/badge/Papers-27-117469?labelColor=424c58" alt="Papers 27" height="20"></a>
+  <a href="#updates"><img src="https://img.shields.io/badge/Updated-2026--12--14-376d95?labelColor=424c58" alt="Updated 2026-12-14" height="20"></a>
+  <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-377a54?labelColor=424c58" alt="PRs welcome" height="20"></a>
+</p>
 
+<p align="center">
+  <a href="#papers">Papers</a>&thinsp;·&thinsp;<a href="papers.md">Index</a>&thinsp;·&thinsp;<a href="#updates">Updates</a>&thinsp;·&thinsp;<a href="https://github.com/bingjunluo/awesome-video-evolving-rsi/issues/new?title=%5BPaper%5D%20&amp;body=%2A%2APaper%20title%20and%20link%2A%2A%0A%3C%21--%20arXiv%2C%20DOI%2C%20or%20publisher%20URL%20--%3E%0A%0A%2A%2AVideo%20task%2A%2A%0A%0A%2A%2AWhat%20feedback%20does%20the%20system%20receive%3F%2A%2A%0A%0A%2A%2AWhat%20changes%20after%20feedback%2C%20and%20how%20is%20it%20reused%3F%2A%2A%0A%3C%21--%20Model%20weights%2C%20agent%20workflow%2C%20memory%2C%20tools%2C%20or%20skills.%20--%3E%0A%0A%2A%2AMethod%20evidence%2A%2A%0A%3C%21--%20Point%20to%20the%20relevant%20section%20or%20figure.%20--%3E%0A%0A%2A%2AOfficial%20code%2C%20project%20page%2C%20or%20publication%20record%20%28if%20available%29%2A%2A%0A">Suggest&nbsp;a&nbsp;paper</a>
+</p>
+
+A curated list of papers on self-improvement in video understanding and video-language models.
+
+> [!NOTE]
+> **What is Recursive Self-Improvement (RSI) in video understanding?**
+>
+> RSI enables video understanding systems to iteratively analyze their own behavior, identify limitations, and refine their capabilities through feedback. Each improved system participates in its own next round of improvement, forming a recursive loop.
+>
+> This collection focuses on RSI and related self-evolving approaches across four dimensions — **agent harnesses, model weights, reusable memory, and tools & skills**.
+
+<details>
+<summary><strong>Research map</strong></summary>
+<br>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/overview-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/overview-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img src="assets/overview-light.svg" width="100%" loading="lazy" alt="Feedback from a video task guides the next round of self-improvement. The system can revise its agent harness, model weights, reusable memory, or tools and skills.">
+</picture>
+</details>
+
+<!-- catalog:stats -->
+<details>
+<summary><strong>Statistics</strong></summary>
+<br>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/targets-dark.svg">
+  <img src="assets/targets-light.svg" width="440" loading="lazy" alt="Primary update targets. Agent harness 12, Model weights 9, Reusable memory 3, Tools &amp; skills 3.">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/submissions-dark.svg">
+  <img src="assets/submissions-light.svg" width="440" loading="lazy" alt="First arXiv submissions among listed papers through 2026-12-14. 2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (8).">
+</picture>
+</p>
+<p align="center"><a href="data/README.md#browse-by-update-target">Browse by target</a> · <a href="data/README.md#monthly-counts">Monthly counts</a> · <a href="data/README.md">Counting rules</a> · <a href="data/papers.json">Paper data (JSON)</a></p>
+</details>
+<!-- /catalog:stats -->
+
+<a name="updates"></a>
+
+<!-- catalog:list -->
 ## 🔥 Updates
 
 - **2026-12-14** — Added 13 papers on agent harness evolution, self-improving video models, and adaptive memory, bringing the collection to 27 papers.
@@ -92,7 +147,10 @@ A curated list of papers on self-improvement in video understanding. We focus on
   Tharindu&nbsp;Fernando, Clinton&nbsp;Fookes
 
 [Paper index](papers.md)
+<!-- /catalog:list -->
 
 ## Contributing
 
-To suggest a paper or update an entry, open an [issue](https://github.com/bingjunluo/awesome-video-evolving-rsi/issues) or a [pull request](https://github.com/bingjunluo/awesome-video-evolving-rsi/pulls). Include the paper link, a brief description of what changes in response to feedback, and any official code or project links.
+To suggest a paper or update an entry, open an [issue](https://github.com/bingjunluo/awesome-video-evolving-rsi/issues) or a [pull request](https://github.com/bingjunluo/awesome-video-evolving-rsi/pulls). Include the paper link and any official code or project links.
+
+For new papers, describe the video task, the feedback the system receives, and how it uses the resulting change in a later decision, clip, or task. Please link to the relevant method section. One-off answer corrections without lasting changes are excluded.

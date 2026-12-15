@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "text": "Added {added} papers on agent harness evolution, self-improving video models, and adaptive memory, bringing the collection to {total} papers."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Released the initial collection of {total} papers on self-improvement in video understanding."
+    }
+  ],
+  "papers": [
+    {
+      "name": "Video-RSI",
+      "title": "Video-RSI: Recursive Self-Improvement of Video Understanding Agents via Harness Evolution",
+      "authors": [
+        "Bingjun Luo",
+        "Jialin Guo",
+        "Siqi Li"
+      ],
+      "arxiv_id": "2609.37950",
+      "arxiv_doi": "10.48550/arXiv.2609.37950",
+      "publication_doi": null,
+      "submitted_on": "2026-09-29",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-video question answering",
+      "what_evolves": "An editor revises the evidence-gathering and reasoning workflow after diagnosing failures, then checks accuracy and cost",
+      "method_url": "https://arxiv.org/html/2609.37950v1#S3.SS4",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bingjunluo/Video-RSI",
+          "source": "https://arxiv.org/abs/2609.37950"
+        },
+        {
+          "label": "Project",
+          "url": "https://bingjunluo.github.io/Video-RSI/",
+          "source": "https://github.com/bingjunluo/Video-RSI/blob/main/README.md"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "MetaVideoAgent",
+      "title": "MetaVideoAgent: Automated Video-Agent Evolution for Long-Form Video Understanding",
+      "authors": [
+        "Benlei Cui",
+        "Ruize Wang",
+        "Junjie Li",
+        "Jinhao Chen",
+        "Longtao Huang",
+        "Yinghao Chen",
+        "Yuwen Zhai",
+        "Jingqun Tang",
+        "Ruijian Jia",
+        "Weiwei Wu",
+        "Pengfei Sun",
+        "Haiwen Hong"
+      ],
+      "arxiv_id": "2608.04587",
+      "arxiv_doi": "10.48550/arXiv.2608.04587",
+      "publication_doi": null,
+      "submitted_on": "2026-08-05",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-form video question answering",
+      "what_evolves": "An evolution agent edits the code of the module responsible for a failure and adjusts its dependencies",
+      "method_url": "https://arxiv.org/html/2608.04587v1#S4.SS5",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Alibaba-VELLDEPTH/MetaVideoAgent",
+          "source": "https://arxiv.org/abs/2608.04587"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VideoHarness-RSI",
+      "title": "VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models",
+      "authors": [
+        "Guoyang Xu",
+        "Hao Chen"
+      ],
+      "arxiv_id": "2608.24302",
+      "arxiv_doi": "10.48550/arXiv.2608.24302",
+      "publication_doi": null,
+      "submitted_on": "2026-08-25",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-video question answering",
+      "what_evolves": "Search uses evaluation results to refine programs that build the visual context for a frozen model",
+      "method_url": "https://arxiv.org/html/2608.24302v2#S3.SS2",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tencent/VideoHarness-RSI",
+          "source": "https://arxiv.org/html/2608.24302v2#p3.1"
+        }
+      ],
+      "publication": {
+        "type": "workshop",
+        "label": "NeurIPS 2026 Meta-Agents Workshop Poster",
+        "source": "https://neurips.cc/virtual/2026/169833"
+      }
+    },
+    {
+      "name": "Flex-RSI",
+      "title": "Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents",
+      "authors": [
+        "Jingdong Zhang",
+        "Jionghao Wang",
+        "Zhengming Yu",
+        "Yancheng Cai",
+        "Wei Chow",
+        "Chris Choy",
+        "Zhiyang Dou",
+        "Hang Hua",
+        "Jiachen Li",
+        "Zhixuan Liu",
+        "Chen Wang",
+        "Songlin Wei",
+        "Siyuan Yang",
+        "Yu Yuan",
+        "Xiaohang Zhan",
+        "Yucheng Zhang",
+        "Shuhong Zheng",
+        "Xin Li",
+        "Lingjie Liu",
+        "Wojciech Matusik",
+        "Zhengzhong Tu",
+        "Wenping Wang"
+      ],
+      "arxiv_id": "2611.08946",
+      "arxiv_doi": "10.48550/arXiv.2611.08946",
+      "publication_doi": null,
+      "submitted_on": "2026-11-06",
+      "added_on": "2026-12-14",
+      "primary_target": "harness",
+      "other_targets": [
+        "tools"
+      ],
+      "video_task": "Video tasks within a broader benchmark, including Ego-Exo Memory and Kinematics",
+      "what_evolves": "Agents use execution traces and validation results to revise prompts, tools, workflows, and instructions for further improvement",
+      "method_url": "https://arxiv.org/html/2611.08946v1#S3.SS2",
+      "links": [
+        {
+          "label": "Benchmark",
+          "url": "https://github.com/flex-rsi/rsi-bench",
+          "source": "https://github.com/flex-rsi/rsi-bench/blob/main/README.md"
+        },
+        {
+          "label": "Project",
+          "url": "https://flex-rsi.github.io/",
+          "source": "https://arxiv.org/abs/2611.08946"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "EvoGround",
+      "title": "EvoGround: Self-Evolving Video Agents for Video Temporal Grounding",
+      "authors": [
+        "Minjoon Jung",
+        "Byoung-Tak Zhang",
+        "Lorenzo Torresani"
+      ],
+      "arxiv_id": "2605.13803",
+      "arxiv_doi": "10.48550/arXiv.2605.13803",
+      "publication_doi": null,
+      "submitted_on": "2026-05-13",
+      "added_on": "2026-12-04",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Video temporal grounding",
+      "what_evolves": "Proposer and solver policies trained by alternating reinforcement learning on unannotated videos",
+      "method_url": "https://arxiv.org/html/2605.13803v3#S3.SS3",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/minjoong507/EvoGround",
+          "source": "https://github.com/minjoong507/EvoGround/blob/main/README.md"
+        },
+        {
+          "label": "Project",
+          "url": "https://minjoong507.github.io/projects/EvoGround/",
+          "source": "https://arxiv.org/abs/2605.13803"
+        }
+      ],
+      "publication": {
+        "type": "conference",
+        "label": "NeurIPS 2026",
+        "source": "https://neurips.cc/virtual/2026/poster/153727"
+      }
+    },
+    {
+      "name": "RECAST",
+      "title": "RECAST: Training-Based Recursive Self-Improvement in VideoLLM",
+      "authors": [
+        "Weijie Zhu",
+        "Yuzhe Zhang",
+        "Siyi Guo",
+        "Anzhi Lv",
+        "Hanyu Fu",
+        "Tianyi Ding",
+        "Feiran Liu",
+        "Rongpeng Zhu",
+        "Xin Wei",
+        "Zhiyu Lin",
+        "Hongbo Sun",
+        "Ye Yuan",
+        "Han Fang",
+        "Hao Sun"
+      ],
+      "arxiv_id": "2611.40290",
+      "arxiv_doi": "10.48550/arXiv.2611.40290",
+      "publication_doi": null,
+      "submitted_on": "2026-11-30",
+      "added_on": "2026-12-14",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Video reasoning, temporal grounding, and question answering",
+      "what_evolves": "VideoLLM weights and an evidence-conditioned self-teacher rebuilt from checkpoints before and after reward updates",
+      "method_url": "https://arxiv.org/html/2611.40290v1#S5",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WhiteVentral/RECAST-code",
+          "source": "https://github.com/WhiteVentral/RECAST-code/blob/main/README.md"
+        },
+        {
+          "label": "Project",
+          "url": "https://whiteventral.github.io/RECAST/",
+          "source": "https://arxiv.org/html/2611.40290v1#id1"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VideoEvoHarness",
+      "title": "VideoEvoHarness: Self Evolving Agent Harness from Unlabeled Videos for Video Understanding",
+      "authors": [
+        "Weixin Xu",
+        "Yifan Liu",
+        "Yi Wang",
+        "Mingfei Rong",
+        "Zhenyu Yang",
+        "Zhisheng Zhong",
+        "Shengsheng Qian",
+        "Changsheng Xu"
+      ],
+      "arxiv_id": "2610.15389",
+      "arxiv_doi": "10.48550/arXiv.2610.15389",
+      "publication_doi": null,
+      "submitted_on": "2026-10-11",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Video question answering",
+      "what_evolves": "A frozen model uses success and failure cases to revise both the question generator and the video agent’s workflow",
+      "method_url": "https://arxiv.org/html/2610.15389v1#S3.SS3",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Wei-Xin-Xu/VideoEvoHarness",
+          "source": "https://arxiv.org/abs/2610.15389"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "StreamAPD",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "authors": [
+        "Hongbo Liu",
+        "Peixian Chen",
+        "Kai Zou",
+        "Dian Zheng",
+        "Xiaozhe Li",
+        "Zican Hu",
+        "Peiyuan Zhang",
+        "Mengdan Zhang",
+        "Sihan Liu",
+        "Wei Liu",
+        "Weibo Gu",
+        "Shengjie Zhao"
+      ],
+      "arxiv_id": "2612.11333",
+      "arxiv_doi": "10.48550/arXiv.2612.11333",
+      "publication_doi": null,
+      "submitted_on": "2026-12-07",
+      "added_on": "2026-12-14",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Streaming video question answering and proactive interaction",
+      "what_evolves": "A teacher built on the same base model scores the student’s own responses and guides updates to its timing and answering policies",
+      "method_url": "https://arxiv.org/html/2612.11333v2#S3.SS2",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Alexios-hub/StreamAPD",
+          "source": "https://github.com/Alexios-hub/StreamAPD/blob/main/README.md"
+        },
+        {
+          "label": "Project",
+          "url": "https://alexios-hub.github.io/StreamAPD-Page/",
+          "source": "https://github.com/Alexios-hub/StreamAPD/blob/main/README.md"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "OmniMemory",
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "authors": [
+        "Donghua Cai",
+        "Yunfei Chu",
+        "Yongheng Deng",
+        "Ruixun Liu",
+        "Yuxuan Wang",
+        "Hongcheng Liu",
+        "Jin Xu",
+        "Ju Ren"
+      ],
+      "arxiv_id": "2612.17453",
+      "arxiv_doi": "10.48550/arXiv.2612.17453",
+      "publication_doi": null,
+      "submitted_on": "2026-09-27",
+      "added_on": "2026-12-14",
+      "primary_target": "memory",
+      "other_targets": [],
+      "video_task": "Long-horizon audiovisual question answering",
+      "what_evolves": "Later clips correct earlier identity assignments and update reusable facts about people and relationships",
+      "method_url": "https://arxiv.org/html/2612.17453v1#S3.SS2",
+      "links": [
+        {
+          "label": "Repository",
+          "url": "https://github.com/Donghua-Cai/OmniMemory",
+          "source": "https://arxiv.org/html/2612.17453v1#abstract1.1"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "CAMEL",
+      "title": "CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs",
+      "authors": [
+        "Yuchen Sun",
+        "Siyuan Cheng",
+        "Shi-Zhe Chen",
+        "Yixin Qin",
+        "Yifan Wang",
+        "Jinwen Luo",
+        "Bozhong Tian",
+        "Zheng Wei",
+        "Wei Xi"
+      ],
+      "arxiv_id": "2612.12962",
+      "arxiv_doi": "10.48550/arXiv.2612.12962",
+      "publication_doi": null,
+      "submitted_on": "2026-12-08",
+      "added_on": "2026-12-14",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Video question answering and spatiotemporal reasoning",
+      "what_evolves": "VideoLLM weights updated with GRPO on questions targeting weaknesses detected in each round",
+      "method_url": "https://arxiv.org/html/2612.12962v1#S3.SS4",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/harry0021/CAMEL",
+          "source": "https://github.com/harry0021/CAMEL/blob/main/README.md"
+        },
+        {
+          "label": "Project",
+          "url": "https://harry0021.github.io/CAMEL/",
+          "source": "https://arxiv.org/html/2612.12962v1"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VCC",
+      "title": "Learning to Compile Video Corpora for Agentic Analysis",
+      "authors": [
+        "Seongsu Ha",
+        "Baiqi Li",
+        "Gedas Bertasius"
+      ],
+      "arxiv_id": "2612.06693",
+      "arxiv_doi": "10.48550/arXiv.2612.06693",
+      "publication_doi": null,
+      "submitted_on": "2026-12-04",
+      "added_on": "2026-12-14",
+      "primary_target": "memory",
+      "other_targets": [
+        "tools",
+        "harness"
+      ],
+      "video_task": "Question answering across sports videos",
+      "what_evolves": "Corpus representations, tools, and analysis strategies revised from agent traces and selected for accuracy and query cost",
+      "method_url": "https://arxiv.org/html/2612.06693v1#S4.SS3",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seongsuha/VCC",
+          "source": "https://arxiv.org/abs/2612.06693"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VideoEvolve (Video Temporal Grounding)",
+      "title": "VideoEvolve: Evolving Agent Harnesses for Video Temporal Grounding",
+      "authors": [
+        "Bingjun Luo",
+        "Yuhuan Fan",
+        "Jialin Guo",
+        "Siqi Li"
+      ],
+      "arxiv_id": "2610.01766",
+      "arxiv_doi": "10.48550/arXiv.2610.01766",
+      "publication_doi": null,
+      "submitted_on": "2026-10-01",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Video temporal grounding",
+      "what_evolves": "Validation results determine which changes to grounding code and instructions carry over to the next round",
+      "method_url": "https://arxiv.org/html/2610.01766v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "EvoVid",
+      "title": "EvoVid: Temporal-Centric Self-Evolution for Video Large Language Models",
+      "authors": [
+        "Shiqi Huang",
+        "Ziyue Wang",
+        "Zhongrong Zuo",
+        "Han Qiu",
+        "Qi She",
+        "Bihan Wen"
+      ],
+      "arxiv_id": "2605.21931",
+      "arxiv_doi": "10.48550/arXiv.2605.21931",
+      "publication_doi": null,
+      "submitted_on": "2026-05-21",
+      "added_on": "2026-12-04",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Video question answering and temporal reasoning",
+      "what_evolves": "Separate questioner and solver LoRA adapters initialized from the same base model and trained alternately with GRPO",
+      "method_url": "https://arxiv.org/html/2605.21931v1#S3",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://huangshiqi128.github.io/EvoVid/",
+          "source": "https://github.com/HuangShiqi128/EvoVid/blob/main/README.md"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VideoHarness-SRSI",
+      "title": "VideoHarness-SRSI: Structured Recursive Self-Improvement for Video Understanding Harness",
+      "authors": [
+        "Zihao Lin",
+        "Haoyu Dong",
+        "Haobo Xu",
+        "Chi-Chih Chang",
+        "Xuying Ning",
+        "Yinglong Xia",
+        "Shuang Yang",
+        "Zhuokai Zhao",
+        "Xinying Song",
+        "Dongfang Liu",
+        "Lifu Huang",
+        "Yang Song",
+        "Qifan Wang"
+      ],
+      "arxiv_id": "2610.19424",
+      "arxiv_doi": "10.48550/arXiv.2610.19424",
+      "publication_doi": null,
+      "submitted_on": "2026-10-14",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Video question answering, including streaming, and temporal grounding",
+      "what_evolves": "Structured validation feedback guides revisions to the executable components of a frozen model’s video workflow",
+      "method_url": "https://arxiv.org/html/2610.19424v2#S4",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://zihaolinqz.github.io/VHarness-SRSI/",
+          "source": "https://arxiv.org/html/2610.19424v2#id2"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "BiFocal",
+      "title": "BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning",
+      "authors": [
+        "Jiangwen Dong",
+        "Hao Lan",
+        "Wanyu Lin"
+      ],
+      "arxiv_id": "2611.39242",
+      "arxiv_doi": "10.48550/arXiv.2611.39242",
+      "publication_doi": null,
+      "submitted_on": "2026-11-29",
+      "added_on": "2026-12-04",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Long-video question answering and reasoning",
+      "what_evolves": "Separate LoRA adapters for the reader and orchestrator learn how to use video memory from reasoning trajectories",
+      "method_url": "https://arxiv.org/html/2611.39242v1#S3.SS3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "OmniHarness-RSI",
+      "title": "OmniHarness-RSI: Modality-Aware Harness Evolution for Omnimodal Understanding",
+      "authors": [
+        "Shilin Ma",
+        "Xingming Shui",
+        "Jinglin Chen",
+        "Zetong Zhao",
+        "Jingqi Tian",
+        "Deyi Zhu",
+        "Yansong Tang"
+      ],
+      "arxiv_id": "2611.32951",
+      "arxiv_doi": "10.48550/arXiv.2611.32951",
+      "publication_doi": null,
+      "submitted_on": "2026-11-24",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Multimodal question answering over video and audio",
+      "what_evolves": "Evaluation across tasks guides changes to modality selection, evidence localization, and perception workflows",
+      "method_url": "https://arxiv.org/html/2611.32951v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "EvoMem",
+      "title": "EvoMem: Self-Evolving Skills for Time-Aware Long Video Memory Agents",
+      "authors": [
+        "Yutong Guan",
+        "Meixing Shi",
+        "Haoran Sun",
+        "Bing Sun",
+        "Yuxiang Cai",
+        "Yankai Jiang"
+      ],
+      "arxiv_id": "2611.25889",
+      "arxiv_doi": "10.48550/arXiv.2611.25889",
+      "publication_doi": null,
+      "submitted_on": "2026-11-19",
+      "added_on": "2026-12-04",
+      "primary_target": "tools",
+      "other_targets": [],
+      "video_task": "Long-video question answering",
+      "what_evolves": "Rewards from video question answering guide revisions to a reusable set of retrieval skills",
+      "method_url": "https://arxiv.org/html/2611.25889v1#Sx3.SSx3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoEvolve (Memory and Retrieval)",
+      "title": "VideoEvolve: Co-Evolving Memory and Retrieval for Long Video Understanding",
+      "authors": [
+        "Yongchao Xu",
+        "Bowen Ye",
+        "Jiefeng Gan",
+        "Junkai Ma",
+        "Wenzhao Li",
+        "Sen Tao",
+        "Yi Wei",
+        "Jiawei Liu"
+      ],
+      "arxiv_id": "2610.10183",
+      "arxiv_doi": "10.48550/arXiv.2610.10183",
+      "publication_doi": null,
+      "submitted_on": "2026-10-07",
+      "added_on": "2026-12-04",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Long-video question answering",
+      "what_evolves": "Memory augmentation and retrieval policies, trained alternately while the other policy is fixed",
+      "method_url": "https://arxiv.org/html/2610.10183v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VidHarness",
+      "title": "VidHarness: Evolving Agent Harnesses for Cost-Efficient Long Video Understanding",
+      "authors": [
+        "Susan Liang",
+        "Jianmin Wu",
+        "Daxiang Dong"
+      ],
+      "arxiv_id": "2609.38413",
+      "arxiv_doi": "10.48550/arXiv.2609.38413",
+      "publication_doi": null,
+      "submitted_on": "2026-09-29",
+      "added_on": "2026-12-04",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-video question answering under frame budgets",
+      "what_evolves": "Tree search uses evaluations at different costs to select and refine video processing workflows",
+      "method_url": "https://arxiv.org/html/2609.38413v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoResearcher",
+      "title": "VideoResearcher: Self-Improving Tool Design for Long-Video Understanding",
+      "authors": [
+        "Dingqiang Ye",
+        "Dongdi Zhao",
+        "Kaishen Wang",
+        "Qingqiao Hu",
+        "Jingchen Sun",
+        "Yijun Liang",
+        "Yuqi Jia",
+        "Yiqiao Huang",
+        "Yunjie Tian",
+        "Jiaxing Zhang",
+        "Chuanyang Jin",
+        "Ke Zhang",
+        "Vishal M. Patel",
+        "Di Fu"
+      ],
+      "arxiv_id": "2609.19664",
+      "arxiv_doi": "10.48550/arXiv.2609.19664",
+      "publication_doi": null,
+      "submitted_on": "2026-09-17",
+      "added_on": "2026-12-04",
+      "primary_target": "tools",
+      "other_targets": [],
+      "video_task": "Long-video understanding",
+      "what_evolves": "Agents diagnose failures, implement and test new video analysis tools, and retain them for later tasks",
+      "method_url": "https://arxiv.org/html/2609.19664v1#S3.SS3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoHarness-SPACE",
+      "title": "Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses",
+      "authors": [
+        "Donghyeon Choi",
+        "Hyunmin Cho",
+        "Byeonghun Lee",
+        "Jee Eun Kim",
+        "Kyong Hwan Jin"
+      ],
+      "arxiv_id": "2612.05546",
+      "arxiv_doi": "10.48550/arXiv.2612.05546",
+      "publication_doi": null,
+      "submitted_on": "2026-12-03",
+      "added_on": "2026-12-14",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-video question answering under a frame budget",
+      "what_evolves": "Skill graph connections, activation rules, and parameters revised using execution traces and validation scores",
+      "method_url": "https://arxiv.org/html/2612.05546v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoCoEvo",
+      "title": "VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding",
+      "authors": [
+        "Yuelin Zhang",
+        "Li Zhao",
+        "ShuaiHang Sun",
+        "Yihao Sun",
+        "Xingyu Qian",
+        "Yuanxing Xu",
+        "Ruijin Jin",
+        "Han Zhu",
+        "Wenbing Huang"
+      ],
+      "arxiv_id": "2612.01732",
+      "arxiv_doi": "10.48550/arXiv.2612.01732",
+      "publication_doi": null,
+      "submitted_on": "2026-12-01",
+      "added_on": "2026-12-14",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Long-video question answering",
+      "what_evolves": "The solver harness and its failure diagnosis policy, refined together through paired validation",
+      "method_url": "https://arxiv.org/html/2612.01732v1#S3.SS4",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "MORSE",
+      "title": "MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research",
+      "authors": [
+        "Ce Zhang",
+        "Jianshu Zhang",
+        "Jinxi He",
+        "Xiyuan Yang",
+        "Pan Wang",
+        "Han Liu",
+        "Katia Sycara",
+        "Yaqi Xie"
+      ],
+      "arxiv_id": "2611.30011",
+      "arxiv_doi": "10.48550/arXiv.2611.30011",
+      "publication_doi": null,
+      "submitted_on": "2026-11-23",
+      "added_on": "2026-12-14",
+      "primary_target": "harness",
+      "other_targets": [
+        "tools"
+      ],
+      "video_task": "Streaming video question answering",
+      "what_evolves": "Memory storage, retrieval, and perception tools revised after failures and selected on held-out streams",
+      "method_url": "https://arxiv.org/html/2611.30011v1#S3.SS2",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://zhangce01.github.io/morse/",
+          "source": "https://arxiv.org/abs/2611.30011"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "EvoVAU",
+      "title": "EvoVAU: Tool Evolution for Video Anomaly Understanding",
+      "authors": [
+        "Benfeng Wang",
+        "Chao Huang",
+        "Yudong Cheng",
+        "Chengliang Liu",
+        "Wei Wang",
+        "Wenqi Ren"
+      ],
+      "arxiv_id": "2611.33808",
+      "arxiv_doi": "10.48550/arXiv.2611.33808",
+      "publication_doi": null,
+      "submitted_on": "2026-11-25",
+      "added_on": "2026-12-14",
+      "primary_target": "tools",
+      "other_targets": [],
+      "video_task": "Video anomaly understanding",
+      "what_evolves": "The tool library changes only when accuracy improves both overall and on questions using the revised tools",
+      "method_url": "https://arxiv.org/html/2611.33808v1#S3.SS2",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "PAST",
+      "title": "Prefix-Aligned Self-Training for Streaming Video Question Answering",
+      "authors": [
+        "Chenjia Min",
+        "Zhiyuan Yang",
+        "Yixiao Wei",
+        "Chen Wang",
+        "Jiajun Peng",
+        "Jiesong He",
+        "Heming Sun",
+        "Shaorui Pi",
+        "Chuangxin Zhao",
+        "Xuan Zhang"
+      ],
+      "arxiv_id": "2612.16794",
+      "arxiv_doi": "10.48550/arXiv.2612.16794",
+      "publication_doi": null,
+      "submitted_on": "2026-12-10",
+      "added_on": "2026-12-14",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Response timing in streaming video question answering",
+      "what_evolves": "A frozen copy of the initial model helps verify training examples for a single round of decoder LoRA updates",
+      "method_url": "https://arxiv.org/html/2612.16794v1#S4.SS2",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "JoyInside-Perception-VL",
+      "title": "JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models",
+      "authors": [
+        "YuJia Hu",
+        "LuYao Wang",
+        "JingYi Yuan",
+        "JingFu Sun",
+        "GangYi Li",
+        "ChenJun Ma",
+        "Ge Gao",
+        "JiaJun Liu",
+        "JiaWei Han",
+        "ZongHao Qi",
+        "TingTing Gao",
+        "JianYong Wang",
+        "Xu Yang"
+      ],
+      "arxiv_id": "2612.10616",
+      "arxiv_doi": "10.48550/arXiv.2612.10616",
+      "publication_doi": null,
+      "submitted_on": "2026-12-07",
+      "added_on": "2026-12-14",
+      "primary_target": "weights",
+      "other_targets": [],
+      "video_task": "Video understanding with compressed visual inputs",
+      "what_evolves": "A full-frame teacher scores student responses to update the predictive frame encoder while the shared backbone stays frozen",
+      "method_url": "https://arxiv.org/html/2612.10616v1#S3.SS3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "Beyond Detection",
+      "title": "Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries",
+      "authors": [
+        "Tharindu Fernando",
+        "Clinton Fookes"
+      ],
+      "arxiv_id": "2612.14314",
+      "arxiv_doi": "10.48550/arXiv.2612.14314",
+      "publication_doi": null,
+      "submitted_on": "2026-12-09",
+      "added_on": "2026-12-14",
+      "primary_target": "memory",
+      "other_targets": [],
+      "video_task": "Audio-visual forgery localization and discovery",
+      "what_evolves": "The localizer’s predictions add and merge prototypes of unfamiliar forgery types across clips",
+      "method_url": "https://arxiv.org/html/2612.14314v2#S3.SS3",
+      "links": [],
+      "publication": null
+    }
+  ]
+}

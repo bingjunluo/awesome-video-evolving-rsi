@@ -18,11 +18,12 @@ LABELS = {"harness": "Agent harness", "weights": "Model weights",
           "memory": "Reusable memory", "tools": "Tools & skills"}
 INDEX_START = """# Self-Improvement in Video Understanding
 
-Each row identifies the video task and what the method updates in response to feedback. Paper titles link to arXiv, and each **Method** link points to the relevant section of the paper.
+Each row identifies the video task and what the method updates in response to feedback. Paper names link to arXiv. **Method** opens the relevant section. The first column also lists verified repositories, project pages, and plugins where available.
 
 | Paper | Video task | What evolves |
 | --- | --- | --- |
 """
+PAPERS_HEADING = "## 📄 Papers"
 INDEX_END = "\n[Paper list and project links](README.md#papers)\n"
 
 
@@ -142,8 +143,10 @@ def render_lists(data):
         authors = ", ".join(a.replace(" ", "&nbsp;") for a in p["authors"])
         lines.extend([head, f"  {title}\\", f"  {authors}"])
         first = f"[{p['name']}]({paper}) · [Method]({p['method_url']})"
+        if p["links"]:
+            first += "<br>" + " · ".join(f'[{l["label"]}]({l["url"]})' for l in p["links"])
         rows.append(f"| {first} | {p['video_task']} | {p['what_evolves']} |")
-    listing = ("## 🔥 Updates\n\n" + "\n".join(updates) + "\n\n## Papers\n\n"
+    listing = ("## 🔥 Updates\n\n" + "\n".join(updates) + '\n\n<a name="papers"></a>\n\n' + PAPERS_HEADING + "\n\n"
                + "\n".join(lines) + "\n\n[Paper index](papers.md)")
     index = INDEX_START + "\n".join(rows) + "\n" + INDEX_END
     return listing, index, max(set(dates) | set(messages))
@@ -169,6 +172,12 @@ def months(papers, latest):
     return [(m, submitted[m]) for m in out], "\n".join(rows)
 
 
+# The host may preload SVGs while the section is closed. Keep the first reveal,
+# then highlight existing marks on a shared clock without resetting the data.
+CYCLE_MS = 4600
+START_MS = 2180
+
+
 def chart_motion(targets_panel, points):
     """The unstyled SVG is the finished chart, including all labels."""
     if targets_panel:
@@ -178,7 +187,20 @@ def chart_motion(targets_panel, points):
   62%  { opacity:1; stroke-width:19.5px }
   100% { opacity:1; stroke-width:17px }
 }
-.slot { animation:lightSlot 270ms cubic-bezier(.25,.6,.4,1) both }
+@keyframes sweepSlot {
+  0%,20%,100% { stroke-width:17px; opacity:.88 }
+  6% { stroke-width:23px; opacity:1 }
+}
+@keyframes orbit {
+  from { transform:rotate(0deg) }
+  to { transform:rotate(360deg) }
+}
+@keyframes emerge {
+  from { opacity:0 }
+  to { opacity:1 }
+}
+.slot { animation:lightSlot 270ms cubic-bezier(.25,.6,.4,1) both, sweepSlot CYCLEms ease-in-out infinite }
+.orbit { transform-origin:106px 141px; animation:orbit CYCLEms STARTms linear infinite, emerge 240ms STARTms linear both }
 """
     else:
         # Reveal the line and the dashed last segment without altering their shape.
@@ -210,7 +232,16 @@ def chart_motion(targets_panel, points):
             rules += "@keyframes track {\n" + "\n".join(steps) + "\n}\n"
             rules += (".cursor { animation:track 1640ms 140ms linear both,"
                       " soften 1640ms 140ms linear both }\n")
-    return '<style>@media (prefers-reduced-motion: no-preference) {\n' + rules + '}</style>'
+            rules += """
+@keyframes pass {
+  0%,100% { opacity:0 }
+  5%,95% { opacity:1 }
+}
+.runner { animation:track CYCLEms STARTms linear infinite, pass CYCLEms STARTms linear infinite }
+"""
+    rules = rules.replace("CYCLEms", f"{CYCLE_MS}ms").replace("STARTms", f"{START_MS}ms")
+    return ('<style>@media (prefers-reduced-motion: no-preference) {\n' + rules +
+            '}\nsvg:target * {animation:none !important}</style>')
 
 
 def chart(kind, dark, targets, series, stamp):
@@ -230,7 +261,7 @@ def chart(kind, dark, targets, series, stamp):
             if is_target else ", ".join(f"{m} ({n})" for m, n in series))
     accent = teal if is_target else orange
     svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" '
-           'viewBox="0 0 440 270" role="img" aria-labelledby="title description">',
+           'viewBox="0 0 440 270" id="still" role="img" aria-labelledby="title description">',
            f'<title id="title">{title}</title><desc id="description">{escape(desc)}</desc>',
            '<defs><linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">',
            f'<stop offset="0" stop-color="{orange}" stop-opacity=".25"/>',
@@ -269,7 +300,8 @@ def chart(kind, dark, targets, series, stamp):
 
     def animate_slot(index, slots):
         delay = round(100 + 1610 * index / max(1, slots - 1))
-        svg[-1] = svg[-1].replace('/>', f' class="slot" style="animation-delay:{delay}ms"/>')
+        phase = round(START_MS + CYCLE_MS * ((index + .5) / slots - .06))
+        svg[-1] = svg[-1].replace('/>', f' class="slot" style="animation-delay:{delay}ms,{phase}ms"/>')
 
     if is_target:
         # A discrete band for small collections. Continuous proportional sectors
@@ -310,6 +342,11 @@ def chart(kind, dark, targets, series, stamp):
             svg.append(f'<rect x="213" y="{y-5}" width="10" height="10" rx="2.4" fill="{colors[j]}"/>')
             label(233, y+5.5, name, 15.3, ink, 500, tracking=-.22)
             label(416, y+6, count, 18 if count<100 else 15, ink, 700, "end")
+        svg.append('<g class="orbit" opacity="0">')
+        # A slim running index outside the segments never covers the total.
+        stroke("M66 70.566 A81 81 0 0 1 106 60", muted, 1.45, opacity=.68)
+        circle(cx, 60, 3.1, ink, bg, 1.25)
+        svg.append('</g>')
         circle(cx, cy, 53, "none", rule, .9)
         label(cx, cy+5, total, 41 if total<100 else 34, ink, 700, "middle", -1)
         label(cx, cy+25, "PAPERS", 11.8, muted, 700, "middle", 1.5, True)
@@ -359,6 +396,11 @@ def chart(kind, dark, targets, series, stamp):
             circle(0, 0, 9, orange+"33")
             circle(0, 0, 4.3, orange, bg, 1.3)
             svg.append('</g>')
+            svg.append('<g class="runner" opacity="0">')
+            circle(0, 0, 10, orange+"38")
+            circle(0, 0, 5.4, orange, bg, 1.35)
+            circle(0, 0, 2.2, "#fffbf1")
+            svg.append('</g>')
         stroke("M22 227H418")
         start=as_date(series[0][0]+"-01")
         label(22,253,f"{start:%b %Y} – {last:%d %b %Y}",14,muted)
@@ -406,6 +448,8 @@ def stats_markup(targets, series, stamp):
     by_month = ", ".join(f"{m} ({n})" for m,n in series[-12:])
     def panel(kind, alt):
         return (f'<picture>\n'
+                f'  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/{kind}-dark.svg#still">\n'
+                f'  <source media="(prefers-reduced-motion: reduce)" srcset="assets/{kind}-light.svg#still">\n'
                 f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{kind}-dark.svg">\n'
                 f'  <img src="assets/{kind}-light.svg" width="440" loading="lazy" alt="{escape(alt)}">\n'
                 f'</picture>')
@@ -440,13 +484,17 @@ def build(data):
         readme, n = re.subn(re.escape(start) + pattern, lambda _: start+value, readme)
         require(n == 1, f"Expected one badge matching {start}")
 
-    lines = readme.split("## Papers\n\n")[1].split("\n\n[Paper index]")[0].splitlines()
+    lines = readme.split(PAPERS_HEADING + "\n\n")[1].split("\n\n[Paper index]")[0].splitlines()
     rows = [s for s in index.splitlines() if s.startswith("|")]
     require(len(lines) == 3*len(papers) and len(rows) == len(papers)+2,
             "Check the paper count and the two list formats")
     for i, p in enumerate(papers):
         a, b, c = lines[3*i:3*i+3]
         key = "/abs/" + p["arxiv_id"] + ")"
+        for link in p["links"]:
+            dest = "(" + link["url"] + ")"
+            require(dest in a and dest in rows[i+2].split("|")[1],
+                    f"Missing resource link for {p['name']}")
         require(a.startswith("- ") and a.endswith("\\") and b.endswith("\\")
                 and c.startswith("  ") and key in a and key in rows[i+2]
                 and rows[i+2].count("|") == 4, f"Invalid entry for {p['name']}")

@@ -1,9 +1,13 @@
-<h1 align="center">
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
     <img src="assets/banner-light.webp" width="100%" alt="Awesome Video-RSI — Self-Improvement in Video Understanding">
   </picture>
-</h1>
+</p>
+
+<h1 align="center">🕶️ Awesome Video-RSI</h1>
+
+<p align="center"><strong>A curated list of papers on self-improvement in video understanding and video-language models.</strong></p>
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://raw.githubusercontent.com/sindresorhus/awesome/main/media/badge.svg" alt="Awesome" height="20"></a>
@@ -13,10 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="#papers">Papers</a>&thinsp;·&thinsp;<a href="papers.md">Index</a>&thinsp;·&thinsp;<a href="#updates">Updates</a>&thinsp;·&thinsp;<a href="https://github.com/bingjunluo/awesome-video-evolving-rsi/issues/new?title=%5BPaper%5D%20&amp;body=%2A%2APaper%20title%20and%20link%2A%2A%0A%3C%21--%20arXiv%2C%20DOI%2C%20or%20publisher%20URL%20--%3E%0A%0A%2A%2AVideo%20task%2A%2A%0A%0A%2A%2AWhat%20feedback%20does%20the%20system%20receive%3F%2A%2A%0A%0A%2A%2AWhat%20changes%20after%20feedback%2C%20and%20how%20is%20it%20reused%3F%2A%2A%0A%3C%21--%20Model%20weights%2C%20agent%20workflow%2C%20memory%2C%20tools%2C%20or%20skills.%20--%3E%0A%0A%2A%2AMethod%20evidence%2A%2A%0A%3C%21--%20Point%20to%20the%20relevant%20section%20or%20figure.%20--%3E%0A%0A%2A%2AOfficial%20code%2C%20project%20page%2C%20or%20publication%20record%20%28if%20available%29%2A%2A%0A">Suggest&nbsp;a&nbsp;paper</a>
+  <a href="#papers"><strong>Papers</strong></a> &nbsp;·&nbsp; <a href="papers.md"><strong>Index</strong></a> &nbsp;·&nbsp; <a href="#updates"><strong>Updates</strong></a> &nbsp;·&nbsp; <a href="https://github.com/bingjunluo/awesome-video-evolving-rsi/issues/new?title=%5BPaper%5D%20&amp;body=%2A%2APaper%20title%20and%20link%2A%2A%0A%3C%21--%20arXiv%2C%20DOI%2C%20or%20publisher%20URL%20--%3E%0A%0A%2A%2AVideo%20task%2A%2A%0A%0A%2A%2AWhat%20feedback%20does%20the%20system%20receive%3F%2A%2A%0A%0A%2A%2AWhat%20changes%20after%20feedback%2C%20and%20how%20is%20it%20reused%3F%2A%2A%0A%3C%21--%20Model%20weights%2C%20agent%20workflow%2C%20memory%2C%20tools%2C%20or%20skills.%20--%3E%0A%0A%2A%2AMethod%20evidence%2A%2A%0A%3C%21--%20Point%20to%20the%20relevant%20section%20or%20figure.%20--%3E%0A%0A%2A%2AOfficial%20code%2C%20project%20page%2C%20or%20publication%20record%20%28if%20available%29%2A%2A%0A"><strong>Suggest&nbsp;a&nbsp;paper</strong></a>
 </p>
-
-A curated list of papers on self-improvement in video understanding and video-language models.
 
 > [!NOTE]
 > **What is Recursive Self-Improvement (RSI) in video understanding?**
@@ -42,10 +44,14 @@ A curated list of papers on self-improvement in video understanding and video-la
 <br>
 <p align="center">
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/targets-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/targets-light.svg#still">
   <source media="(prefers-color-scheme: dark)" srcset="assets/targets-dark.svg">
   <img src="assets/targets-light.svg" width="440" loading="lazy" alt="Primary update targets. Agent harness 12, Model weights 9, Reusable memory 3, Tools &amp; skills 3.">
 </picture>
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/submissions-dark.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/submissions-light.svg#still">
   <source media="(prefers-color-scheme: dark)" srcset="assets/submissions-dark.svg">
   <img src="assets/submissions-light.svg" width="440" loading="lazy" alt="First arXiv submissions among listed papers through 2026-12-14. 2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (8).">
 </picture>
@@ -62,7 +68,9 @@ A curated list of papers on self-improvement in video understanding and video-la
 - **2026-12-14** — Added 13 papers on agent harness evolution, self-improving video models, and adaptive memory, bringing the collection to 27 papers.
 - **2026-12-04** — Released the initial collection of 14 papers on self-improvement in video understanding.
 
-## Papers
+<a name="papers"></a>
+
+## 📄 Papers
 
 - Video-RSI [\[Paper\]](https://arxiv.org/abs/2609.37950) [\[GitHub\]](https://github.com/bingjunluo/Video-RSI) [\[Project\]](https://bingjunluo.github.io/Video-RSI/)\
   *Video-RSI: Recursive Self-Improvement of Video Understanding Agents via Harness Evolution*\
@@ -73,7 +81,7 @@ A curated list of papers on self-improvement in video understanding and video-la
 - VideoHarness-RSI [\[Paper\]](https://arxiv.org/abs/2608.24302) [\[GitHub\]](https://github.com/Tencent/VideoHarness-RSI)\
   *VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models* · [NeurIPS 2026 Meta-Agents Workshop Poster](https://neurips.cc/virtual/2026/169833)\
   Guoyang&nbsp;Xu, Hao&nbsp;Chen
-- Flex-RSI [\[Paper\]](https://arxiv.org/abs/2611.08946) [\[Benchmark\]](https://github.com/flex-rsi/rsi-bench) [\[Project\]](https://flex-rsi.github.io/)\
+- Flex-RSI [\[Paper\]](https://arxiv.org/abs/2611.08946) [\[GitHub\]](https://github.com/flex-rsi/rsi-bench) [\[Project\]](https://flex-rsi.github.io/)\
   *Flex-RSI: Benchmarking Recursive Self-Improvement of Frontier Agents*\
   Jingdong&nbsp;Zhang, Jionghao&nbsp;Wang, Zhengming&nbsp;Yu, Yancheng&nbsp;Cai, Wei&nbsp;Chow, Chris&nbsp;Choy, Zhiyang&nbsp;Dou, Hang&nbsp;Hua, Jiachen&nbsp;Li, Zhixuan&nbsp;Liu, Chen&nbsp;Wang, Songlin&nbsp;Wei, Siyuan&nbsp;Yang, Yu&nbsp;Yuan, Xiaohang&nbsp;Zhan, Yucheng&nbsp;Zhang, Shuhong&nbsp;Zheng, Xin&nbsp;Li, Lingjie&nbsp;Liu, Wojciech&nbsp;Matusik, Zhengzhong&nbsp;Tu, Wenping&nbsp;Wang
 - EvoGround [\[Paper\]](https://arxiv.org/abs/2605.13803) [\[GitHub\]](https://github.com/minjoong507/EvoGround) [\[Project\]](https://minjoong507.github.io/projects/EvoGround/)\
@@ -88,7 +96,7 @@ A curated list of papers on self-improvement in video understanding and video-la
 - StreamAPD [\[Paper\]](https://arxiv.org/abs/2612.11333) [\[GitHub\]](https://github.com/Alexios-hub/StreamAPD) [\[Project\]](https://alexios-hub.github.io/StreamAPD-Page/)\
   *StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation*\
   Hongbo&nbsp;Liu, Peixian&nbsp;Chen, Kai&nbsp;Zou, Dian&nbsp;Zheng, Xiaozhe&nbsp;Li, Zican&nbsp;Hu, Peiyuan&nbsp;Zhang, Mengdan&nbsp;Zhang, Sihan&nbsp;Liu, Wei&nbsp;Liu, Weibo&nbsp;Gu, Shengjie&nbsp;Zhao
-- OmniMemory [\[Paper\]](https://arxiv.org/abs/2612.17453) [\[Repository\]](https://github.com/Donghua-Cai/OmniMemory)\
+- OmniMemory [\[Paper\]](https://arxiv.org/abs/2612.17453) [\[GitHub\]](https://github.com/Donghua-Cai/OmniMemory) [\[Plugin\]](https://github.com/QwenLM/Qwen-MM-Plugins/tree/main/src/capabilities/omni-memory)\
   *OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants*\
   Donghua&nbsp;Cai, Yunfei&nbsp;Chu, Yongheng&nbsp;Deng, Ruixun&nbsp;Liu, Yuxuan&nbsp;Wang, Hongcheng&nbsp;Liu, Jin&nbsp;Xu, Ju&nbsp;Ren
 - CAMEL [\[Paper\]](https://arxiv.org/abs/2612.12962) [\[GitHub\]](https://github.com/harry0021/CAMEL) [\[Project\]](https://harry0021.github.io/CAMEL/)\
@@ -106,7 +114,7 @@ A curated list of papers on self-improvement in video understanding and video-la
 - VideoHarness-SRSI [\[Paper\]](https://arxiv.org/abs/2610.19424) [\[Project\]](https://zihaolinqz.github.io/VHarness-SRSI/)\
   *VideoHarness-SRSI: Structured Recursive Self-Improvement for Video Understanding Harness*\
   Zihao&nbsp;Lin, Haoyu&nbsp;Dong, Haobo&nbsp;Xu, Chi-Chih&nbsp;Chang, Xuying&nbsp;Ning, Yinglong&nbsp;Xia, Shuang&nbsp;Yang, Zhuokai&nbsp;Zhao, Xinying&nbsp;Song, Dongfang&nbsp;Liu, Lifu&nbsp;Huang, Yang&nbsp;Song, Qifan&nbsp;Wang
-- BiFocal [\[Paper\]](https://arxiv.org/abs/2611.39242)\
+- BiFocal [\[Paper\]](https://arxiv.org/abs/2611.39242) [\[GitHub\]](https://github.com/Jiangwen-Dong/BiFocal)\
   *BiFocal: Self-Evolving Local-Global Memory Agents for Long-Video Reasoning*\
   Jiangwen&nbsp;Dong, Hao&nbsp;Lan, Wanyu&nbsp;Lin
 - OmniHarness-RSI [\[Paper\]](https://arxiv.org/abs/2611.32951)\

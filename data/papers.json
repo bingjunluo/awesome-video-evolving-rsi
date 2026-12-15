@@ -150,7 +150,7 @@
       "method_url": "https://arxiv.org/html/2611.08946v1#S3.SS2",
       "links": [
         {
-          "label": "Benchmark",
+          "label": "GitHub",
           "url": "https://github.com/flex-rsi/rsi-bench",
           "source": "https://github.com/flex-rsi/rsi-bench/blob/main/README.md"
         },
@@ -339,9 +339,14 @@
       "method_url": "https://arxiv.org/html/2612.17453v1#S3.SS2",
       "links": [
         {
-          "label": "Repository",
+          "label": "GitHub",
           "url": "https://github.com/Donghua-Cai/OmniMemory",
           "source": "https://arxiv.org/html/2612.17453v1#abstract1.1"
+        },
+        {
+          "label": "Plugin",
+          "url": "https://github.com/QwenLM/Qwen-MM-Plugins/tree/main/src/capabilities/omni-memory",
+          "source": "https://github.com/Donghua-Cai/OmniMemory/blob/main/README.md"
         }
       ],
       "publication": null
@@ -521,7 +526,13 @@
       "video_task": "Long-video question answering and reasoning",
       "what_evolves": "Separate LoRA adapters for the reader and orchestrator learn how to use video memory from reasoning trajectories",
       "method_url": "https://arxiv.org/html/2611.39242v1#S3.SS3",
-      "links": [],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jiangwen-Dong/BiFocal",
+          "source": "https://github.com/Jiangwen-Dong/BiFocal/blob/main/README.md"
+        }
+      ],
       "publication": null
     },
     {

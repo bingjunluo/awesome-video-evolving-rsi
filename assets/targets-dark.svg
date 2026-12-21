@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270" id="still" role="img" aria-labelledby="title description">
-<title id="title">What evolves</title><desc id="description">Agent harness 12, Model weights 9, Reusable memory 3, Tools &amp; skills 3</desc>
+<title id="title">What evolves</title><desc id="description">Agent harness 16, Model weights 9, Reusable memory 3, Tools &amp; skills 4</desc>
 <style>@media (prefers-reduced-motion: no-preference) {
 
 @keyframes lightSlot {
@@ -46,54 +46,59 @@ svg:target * {animation:none !important}</style>
 <path d="M416 35v-12" fill="none" stroke="#58c2b7" opacity="1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 53H418" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M22 53H63" fill="none" stroke="#58c2b7" opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M108.163 74.035 A67 67 0 0 1 120.711 75.635" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:100ms,1989ms"/>
-<path d="M122.190 75.985 A67 67 0 0 1 135.388 80.789" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:162ms,2160ms"/>
-<path d="M136.747 81.472 A67 67 0 0 1 148.482 89.190" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:224ms,2330ms"/>
-<path d="M149.646 90.167 A67 67 0 0 1 159.285 100.383" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:286ms,2500ms"/>
-<path d="M160.193 101.603 A67 67 0 0 1 167.215 113.766" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:348ms,2671ms"/>
-<path d="M167.818 115.162 A67 67 0 0 1 171.846 128.618" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:410ms,2841ms"/>
-<path d="M172.110 130.115 A67 67 0 0 1 172.927 144.137" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:472ms,3011ms"/>
-<path d="M172.838 145.654 A67 67 0 0 1 170.399 159.486" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:533ms,3182ms"/>
-<path d="M169.963 160.943 A67 67 0 0 1 164.400 173.840" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:595ms,3352ms"/>
-<path d="M163.640 175.156 A67 67 0 0 1 155.252 186.422" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:657ms,3523ms"/>
-<path d="M154.209 187.528 A67 67 0 0 1 143.450 196.556" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:719ms,3693ms"/>
-<path d="M142.180 197.392 A67 67 0 0 1 130.936 203.187" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:781ms,3863ms"/>
+<path d="M108.163 74.035 A67 67 0 0 1 118.325 75.143" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:100ms,1976ms"/>
+<path d="M119.816 75.440 A67 67 0 0 1 130.936 78.813" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:152ms,2120ms"/>
+<path d="M132.340 79.395 A67 67 0 0 1 142.589 84.873" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:204ms,2263ms"/>
+<path d="M143.853 85.717 A67 67 0 0 1 152.836 93.089" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:256ms,2407ms"/>
+<path d="M153.911 94.164 A67 67 0 0 1 161.283 103.147" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:308ms,2551ms"/>
+<path d="M162.127 104.411 A67 67 0 0 1 167.605 114.660" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:360ms,2695ms"/>
+<path d="M168.187 116.064 A67 67 0 0 1 171.560 127.184" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:412ms,2838ms"/>
+<path d="M171.857 128.675 A67 67 0 0 1 172.996 140.240" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:464ms,2982ms"/>
+<path d="M172.996 141.760 A67 67 0 0 1 171.857 153.325" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:515ms,3126ms"/>
+<path d="M171.560 154.816 A67 67 0 0 1 168.187 165.936" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:567ms,3270ms"/>
+<path d="M167.605 167.340 A67 67 0 0 1 162.127 177.589" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:619ms,3413ms"/>
+<path d="M161.283 178.853 A67 67 0 0 1 153.911 187.836" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:671ms,3557ms"/>
+<path d="M152.836 188.911 A67 67 0 0 1 143.853 196.283" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:723ms,3701ms"/>
+<path d="M142.589 197.127 A67 67 0 0 1 132.340 202.605" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:775ms,3845ms"/>
+<path d="M130.936 203.187 A67 67 0 0 1 119.816 206.560" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:827ms,3988ms"/>
+<path d="M118.325 206.857 A67 67 0 0 1 108.163 207.965" fill="none" stroke="#58c2b7" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:879ms,4132ms"/>
 <rect x="213" y="79" width="10" height="10" rx="2.4" fill="#58c2b7"/>
 <text x="233" y="89.5" fill="#f0f6f8" font-size="15.3" font-weight="500" text-anchor="start" letter-spacing="-0.22">Agent harness</text>
-<text x="416" y="90" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">12</text>
-<path d="M126.871 204.666 A67 67 0 0 1 114.533 207.454" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:843ms,4034ms"/>
-<path d="M113.023 207.631 A67 67 0 0 1 98.977 207.631" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:905ms,4204ms"/>
-<path d="M97.467 207.454 A67 67 0 0 1 83.800 204.215" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:967ms,4374ms"/>
-<path d="M82.372 203.695 A67 67 0 0 1 69.820 197.392" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1029ms,4545ms"/>
-<path d="M68.550 196.556 A67 67 0 0 1 57.791 187.528" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1091ms,4715ms"/>
-<path d="M56.748 186.422 A67 67 0 0 1 48.360 175.156" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1153ms,4885ms"/>
-<path d="M47.600 173.840 A67 67 0 0 1 42.037 160.943" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1215ms,5056ms"/>
-<path d="M41.601 159.486 A67 67 0 0 1 39.162 145.654" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1277ms,5226ms"/>
-<path d="M39.073 144.137 A67 67 0 0 1 39.677 131.502" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1338ms,5397ms"/>
+<text x="416" y="90" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">16</text>
+<path d="M103.837 207.965 A67 67 0 0 1 93.675 206.857" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:931ms,4276ms"/>
+<path d="M92.184 206.560 A67 67 0 0 1 81.064 203.187" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:983ms,4420ms"/>
+<path d="M79.660 202.605 A67 67 0 0 1 69.411 197.127" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1035ms,4563ms"/>
+<path d="M68.147 196.283 A67 67 0 0 1 59.164 188.911" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1087ms,4707ms"/>
+<path d="M58.089 187.836 A67 67 0 0 1 50.717 178.853" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1139ms,4851ms"/>
+<path d="M49.873 177.589 A67 67 0 0 1 44.395 167.340" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1191ms,4995ms"/>
+<path d="M43.813 165.936 A67 67 0 0 1 40.440 154.816" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1243ms,5138ms"/>
+<path d="M40.143 153.325 A67 67 0 0 1 39.004 141.760" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1295ms,5282ms"/>
+<path d="M39.004 140.240 A67 67 0 0 1 39.900 130.057" fill="none" stroke="#88acde" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1346ms,5426ms"/>
 <path d="M213 103H416" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="213" y="117" width="10" height="10" rx="2.4" fill="#88acde"/>
 <text x="233" y="127.5" fill="#f0f6f8" font-size="15.3" font-weight="500" text-anchor="start" letter-spacing="-0.22">Model weights</text>
 <text x="416" y="128" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">9</text>
-<path d="M40.428 127.242 A67 67 0 0 1 44.182 115.162" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1400ms,5567ms"/>
-<path d="M44.785 113.766 A67 67 0 0 1 51.807 101.603" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1462ms,5737ms"/>
-<path d="M52.715 100.383 A67 67 0 0 1 61.299 91.092" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1524ms,5908ms"/>
+<path d="M40.744 125.814 A67 67 0 0 1 43.813 116.064" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1398ms,5570ms"/>
+<path d="M44.395 114.660 A67 67 0 0 1 49.873 104.411" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1450ms,5713ms"/>
+<path d="M50.717 103.147 A67 67 0 0 1 57.119 95.178" fill="none" stroke="#e0be7b" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1502ms,5857ms"/>
 <path d="M213 141H416" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="213" y="155" width="10" height="10" rx="2.4" fill="#e0be7b"/>
 <text x="233" y="165.5" fill="#f0f6f8" font-size="15.3" font-weight="500" text-anchor="start" letter-spacing="-0.22">Reusable memory</text>
 <text x="416" y="166" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">3</text>
-<path d="M64.613 88.311 A67 67 0 0 1 75.253 81.472" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1586ms,6078ms"/>
-<path d="M76.612 80.789 A67 67 0 0 1 89.810 75.985" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1648ms,6248ms"/>
-<path d="M91.289 75.635 A67 67 0 0 1 103.837 74.035" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1710ms,6419ms"/>
+<path d="M60.178 92.119 A67 67 0 0 1 68.147 85.717" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1554ms,6001ms"/>
+<path d="M69.411 84.873 A67 67 0 0 1 79.660 79.395" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1606ms,6145ms"/>
+<path d="M81.064 78.813 A67 67 0 0 1 92.184 75.440" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1658ms,6288ms"/>
+<path d="M93.675 75.143 A67 67 0 0 1 103.837 74.035" fill="none" stroke="#f08a63" opacity="1" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round" class="slot" style="animation-delay:1710ms,6432ms"/>
 <path d="M213 179H416" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="213" y="193" width="10" height="10" rx="2.4" fill="#f08a63"/>
 <text x="233" y="203.5" fill="#f0f6f8" font-size="15.3" font-weight="500" text-anchor="start" letter-spacing="-0.22">Tools &amp; skills</text>
-<text x="416" y="204" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">3</text>
+<text x="416" y="204" fill="#f0f6f8" font-size="18" font-weight="700" text-anchor="end" letter-spacing="0">4</text>
 <g class="orbit" opacity="0">
 <path d="M66 70.566 A81 81 0 0 1 106 60" fill="none" stroke="#aec2cd" opacity="0.68" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="106" cy="60" r="3.1" fill="#f0f6f8" stroke="#111d26" stroke-width="1.25"/>
 </g>
 <circle cx="106" cy="141" r="53" fill="none" stroke="#2c414d" stroke-width="0.9"/>
-<text x="106" y="146" fill="#f0f6f8" font-size="41" font-weight="700" text-anchor="middle" letter-spacing="-1">27</text>
+<text x="106" y="146" fill="#f0f6f8" font-size="41" font-weight="700" text-anchor="middle" letter-spacing="-1">32</text>
 <text x="106" y="166" fill="#aec2cd" font-size="11.8" font-weight="700" text-anchor="middle" letter-spacing="1.5" font-family="Consolas, Courier New, monospace">PAPERS</text>
 <path d="M22 227H418" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="22" y="253" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">Primary update target</text>

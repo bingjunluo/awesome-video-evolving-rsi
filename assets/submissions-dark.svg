@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270" id="still" role="img" aria-labelledby="title description">
-<title id="title">First submitted to arXiv</title><desc id="description">2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (8)</desc>
+<title id="title">First submitted to arXiv</title><desc id="description">2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (13)</desc>
 <style>@media (prefers-reduced-motion: no-preference) {
 
 @keyframes draw {
@@ -23,13 +23,13 @@
 .hint { animation:hint 1900ms linear both }
 .point { transform-box:fill-box; transform-origin:center; animation:place 300ms ease-out both }
 @keyframes track {
-  0% { transform:translate(34px,156.25px) }
+  0% { transform:translate(34px,165px) }
   14.2857% { transform:translate(87.1429px,179px) }
   28.5714% { transform:translate(140.286px,179px) }
-  42.8571% { transform:translate(193.429px,156.25px) }
-  57.1429% { transform:translate(246.571px,133.5px) }
-  71.4286% { transform:translate(299.714px,133.5px) }
-  85.7143% { transform:translate(352.857px,99.375px) }
+  42.8571% { transform:translate(193.429px,165px) }
+  57.1429% { transform:translate(246.571px,151px) }
+  71.4286% { transform:translate(299.714px,151px) }
+  85.7143% { transform:translate(352.857px,130px) }
   100% { transform:translate(406px,88px) }
 }
 .cursor { animation:track 1640ms 140ms linear both, soften 1640ms 140ms linear both }
@@ -69,21 +69,21 @@ svg:target * {animation:none !important}</style>
 <path d="M26 179H414" fill="none" stroke="#2c414d" opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <defs><clipPath id="trail" clipPathUnits="userSpaceOnUse"><rect id="reveal" width="440" height="270"/></clipPath></defs>
 <g clip-path="url(#trail)">
-<path d="M34 156.25 L87.1429 179 L140.286 179 L193.429 156.25 L246.571 133.5 L299.714 133.5 L352.857 99.375 L406 88 L406 179 L34 179 Z" fill="url(#wash)"/>
-<path d="M34 156.25L87.1429 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34 165 L87.1429 179 L140.286 179 L193.429 165 L246.571 151 L299.714 151 L352.857 130 L406 88 L406 179 L34 179 Z" fill="url(#wash)"/>
+<path d="M34 165L87.1429 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M87.1429 179L140.286 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M140.286 179L193.429 156.25" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M193.429 156.25L246.571 133.5" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M246.571 133.5L299.714 133.5" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M299.714 133.5L352.857 99.375" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M352.857 99.375L406 88" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<path d="M140.286 179L193.429 165" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M193.429 165L246.571 151" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M246.571 151L299.714 151" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M299.714 151L352.857 130" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352.857 130L406 88" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
 </g>
-<g opacity="0" class="hint"><path d="M34 156.25L87.1429 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.1429 179L140.286 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.286 179L193.429 156.25" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M193.429 156.25L246.571 133.5" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M246.571 133.5L299.714 133.5" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M299.714 133.5L352.857 99.375" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M352.857 99.375L406 88" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/></g>
-<path d="M34 161.25V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<g opacity="0" class="hint"><path d="M34 165L87.1429 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M87.1429 179L140.286 179" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M140.286 179L193.429 165" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M193.429 165L246.571 151" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M246.571 151L299.714 151" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M299.714 151L352.857 130" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M352.857 130L406 88" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/></g>
+<path d="M34 170V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:80ms">
-<circle cx="34" cy="156.25" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
+<circle cx="34" cy="165" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
 </g>
-<text x="34" y="143.25" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="34" y="152" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
 <text x="34" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">May</text>
 <g class="point" style="animation-delay:314ms">
 <circle cx="87.1429" cy="179" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
@@ -95,36 +95,36 @@ svg:target * {animation:none !important}</style>
 </g>
 <text x="140.286" y="166" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">0</text>
 <text x="140.286" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">Jul</text>
-<path d="M193.429 161.25V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M193.429 170V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:783ms">
-<circle cx="193.429" cy="156.25" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
+<circle cx="193.429" cy="165" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
 </g>
-<text x="193.429" y="143.25" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
+<text x="193.429" y="152" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">2</text>
 <text x="193.429" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">Aug</text>
-<path d="M246.571 138.5V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M246.571 156V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:1017ms">
-<circle cx="246.571" cy="133.5" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
+<circle cx="246.571" cy="151" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
 </g>
-<text x="246.571" y="120.5" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="246.571" y="138" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
 <text x="246.571" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">Sep</text>
-<path d="M299.714 138.5V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M299.714 156V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:1251ms">
-<circle cx="299.714" cy="133.5" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
+<circle cx="299.714" cy="151" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
 </g>
-<text x="299.714" y="120.5" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
+<text x="299.714" y="138" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">4</text>
 <text x="299.714" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">Oct</text>
-<path d="M352.857 104.375V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<path d="M352.857 135V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:1486ms">
-<circle cx="352.857" cy="99.375" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
+<circle cx="352.857" cy="130" r="4.9" fill="#f08a63" stroke="#111d26" stroke-width="1.7"/>
 </g>
-<text x="352.857" y="86.375" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
+<text x="352.857" y="117" fill="#f0f6f8" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">7</text>
 <text x="352.857" y="209" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="middle" letter-spacing="0">Nov</text>
 <path d="M406 93V179" fill="none" stroke="#f08a63" opacity="0.28" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4"/>
 <g class="point" style="animation-delay:1720ms">
 <circle cx="406" cy="88" r="10" fill="#f08a63" opacity=".14"/>
 <circle cx="406" cy="88" r="4.8" fill="#111d26" stroke="#f08a63" stroke-width="2.3"/>
 </g>
-<text x="406" y="75" fill="#f08a63" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">8</text>
+<text x="406" y="75" fill="#f08a63" font-size="15.5" font-weight="700" text-anchor="middle" letter-spacing="0">13</text>
 <text x="406" y="209" fill="#f08a63" font-size="14" font-weight="600" text-anchor="middle" letter-spacing="0">Dec</text>
 <g class="cursor" opacity="0">
 <circle cx="0" cy="0" r="9" fill="#f08a6333" stroke="none" stroke-width="1"/>
@@ -136,7 +136,7 @@ svg:target * {animation:none !important}</style>
 <circle cx="0" cy="0" r="2.2" fill="#fffbf1" stroke="none" stroke-width="1"/>
 </g>
 <path d="M22 227H418" fill="none" stroke="#2c414d" opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="22" y="253" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">May 2026 – 14 Dec 2026</text>
+<text x="22" y="253" fill="#aec2cd" font-size="14" font-weight="400" text-anchor="start" letter-spacing="0">May 2026 – 21 Dec 2026</text>
 <path d="M284 248h22" fill="none" stroke="#f08a63" opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
 <circle cx="310" cy="248" r="3.4" fill="#111d26" stroke="#f08a63" stroke-width="1.8"/>
 <text x="416" y="253" fill="#f08a63" font-size="14" font-weight="600" text-anchor="end" letter-spacing="0">Partial month</text>

@@ -2,6 +2,10 @@
   "schema_version": 1,
   "updates": [
     {
+      "date": "2026-12-21",
+      "text": "Added {added} papers on harness evolution, reusable skills, and video data curation, bringing the collection to {total} papers."
+    },
+    {
       "date": "2026-12-14",
       "text": "Added {added} papers on agent harness evolution, self-improving video models, and adaptive memory, bringing the collection to {total} papers."
     },
@@ -606,7 +610,7 @@
       "other_targets": [],
       "video_task": "Long-video question answering",
       "what_evolves": "Memory augmentation and retrieval policies, trained alternately while the other policy is fixed",
-      "method_url": "https://arxiv.org/html/2610.10183v1#S3.SS4",
+      "method_url": "https://arxiv.org/html/2610.10183v2#S3.SS4",
       "links": [],
       "publication": null
     },
@@ -847,6 +851,151 @@
       "video_task": "Audio-visual forgery localization and discovery",
       "what_evolves": "The localizer’s predictions add and merge prototypes of unfamiliar forgery types across clips",
       "method_url": "https://arxiv.org/html/2612.14314v2#S3.SS3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoGeneralist",
+      "title": "VideoGeneralist: Coding Agents Are Strong Video Reasoners",
+      "authors": [
+        "Joseph Fioresi",
+        "Fabian Caba Heilbron",
+        "Shwetha Ram",
+        "Mubarak Shah",
+        "Pankaj Nathani"
+      ],
+      "arxiv_id": "2612.23244",
+      "arxiv_doi": "10.48550/arXiv.2612.23244",
+      "publication_doi": null,
+      "submitted_on": "2026-12-14",
+      "added_on": "2026-12-21",
+      "primary_target": "tools",
+      "other_targets": [],
+      "video_task": "Long-video and cross-video reasoning, temporal action localization",
+      "what_evolves": "A proposer revises reusable instructions and scripts from execution traces and task scores. Validation selects the skill library for the next batch",
+      "method_url": "https://arxiv.org/html/2612.23244v1#S3.SS4",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://joefioresi718.github.io/VideoGeneralist_webpage/",
+          "source": "https://arxiv.org/abs/2612.23244"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "UW-Evolve",
+      "title": "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
+      "authors": [
+        "Chenghao Liu",
+        "Haoyu Liu",
+        "WenKai Zhang",
+        "Yilun Sun",
+        "Yuanxiang Wang"
+      ],
+      "arxiv_id": "2612.23990",
+      "arxiv_doi": "10.48550/arXiv.2612.23990",
+      "publication_doi": null,
+      "submitted_on": "2026-12-15",
+      "added_on": "2026-12-21",
+      "primary_target": "harness",
+      "other_targets": [
+        "memory",
+        "tools"
+      ],
+      "video_task": "Underwater video question answering",
+      "what_evolves": "An editor compares failed and successful runs, tests changes to tools and workflows, and records rejected edits to avoid repeating them",
+      "method_url": "https://arxiv.org/html/2612.23990v1#S3.SS3",
+      "links": [],
+      "publication": null
+    },
+    {
+      "name": "VideoFoundry",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "authors": [
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park",
+        "Sihyeon Kim",
+        "Joonmyung Choi",
+        "Jaewon Chu",
+        "Heera Kim",
+        "Noo-ri Kim",
+        "Minho Kim",
+        "Hyunwoo J. Kim"
+      ],
+      "arxiv_id": "2612.26190",
+      "arxiv_doi": "10.48550/arXiv.2612.26190",
+      "publication_doi": null,
+      "submitted_on": "2026-12-16",
+      "added_on": "2026-12-21",
+      "primary_target": "harness",
+      "other_targets": [],
+      "video_task": "Training data for video question answering and temporal grounding",
+      "what_evolves": "The data engine revises its annotation policy using validation results from video models trained from the same starting checkpoint in each round",
+      "method_url": "https://arxiv.org/html/2612.26190v1#S3.SS2",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://mlv.kaist.ac.kr/VideoFoundry/",
+          "source": "https://arxiv.org/abs/2612.26190"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "SubtleLens",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "authors": [
+        "Junjie Chen",
+        "Yanbin Hao",
+        "Pengyu Liu",
+        "Meng Wang"
+      ],
+      "arxiv_id": "2612.29005",
+      "arxiv_doi": "10.48550/arXiv.2612.29005",
+      "publication_doi": null,
+      "submitted_on": "2026-12-17",
+      "added_on": "2026-12-21",
+      "primary_target": "harness",
+      "other_targets": [
+        "tools"
+      ],
+      "video_task": "Detecting and attributing nonverbal shifts in two-person conversations",
+      "what_evolves": "An editor uses execution traces and task scores to revise observation guidelines and Python detectors. A development set selects which edits to keep",
+      "method_url": "https://arxiv.org/html/2612.29005v1#S4",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://junjie-chen.info/agentic-behavioral-perception/",
+          "source": "https://arxiv.org/abs/2612.29005"
+        }
+      ],
+      "publication": null
+    },
+    {
+      "name": "VideoAHE",
+      "title": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
+      "authors": [
+        "Wenhao Zhang",
+        "Jiaqi Ma",
+        "Yuxuan Chen",
+        "Kuanwei Lin",
+        "Ge Li"
+      ],
+      "arxiv_id": "2612.30523",
+      "arxiv_doi": "10.48550/arXiv.2612.30523",
+      "publication_doi": null,
+      "submitted_on": "2026-12-18",
+      "added_on": "2026-12-21",
+      "primary_target": "harness",
+      "other_targets": [
+        "tools"
+      ],
+      "video_task": "Video question answering, temporal grounding, and text-to-video retrieval",
+      "what_evolves": "A proposer uses scores and execution traces to revise the harness. It tests each fix on new questions about the same and similar evidence before choosing the next version",
+      "method_url": "https://arxiv.org/html/2612.30523v1#S3.SS2",
       "links": [],
       "publication": null
     }

@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/sindresorhus/awesome"><img src="https://raw.githubusercontent.com/sindresorhus/awesome/main/media/badge.svg" alt="Awesome" height="20"></a>
-  <a href="papers.md"><img src="https://img.shields.io/badge/Papers-27-117469?labelColor=424c58" alt="Papers 27" height="20"></a>
-  <a href="#updates"><img src="https://img.shields.io/badge/Updated-2026--12--14-376d95?labelColor=424c58" alt="Updated 2026-12-14" height="20"></a>
+  <a href="papers.md"><img src="https://img.shields.io/badge/Papers-32-117469?labelColor=424c58" alt="Papers 32" height="20"></a>
+  <a href="#updates"><img src="https://img.shields.io/badge/Updated-2026--12--21-376d95?labelColor=424c58" alt="Updated 2026-12-21" height="20"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-377a54?labelColor=424c58" alt="PRs welcome" height="20"></a>
 </p>
 
@@ -47,13 +47,13 @@
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/targets-dark.svg#still">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/targets-light.svg#still">
   <source media="(prefers-color-scheme: dark)" srcset="assets/targets-dark.svg">
-  <img src="assets/targets-light.svg" width="440" loading="lazy" alt="Primary update targets. Agent harness 12, Model weights 9, Reusable memory 3, Tools &amp; skills 3.">
+  <img src="assets/targets-light.svg" width="440" loading="lazy" alt="Primary update targets. Agent harness 16, Model weights 9, Reusable memory 3, Tools &amp; skills 4.">
 </picture>
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/submissions-dark.svg#still">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/submissions-light.svg#still">
   <source media="(prefers-color-scheme: dark)" srcset="assets/submissions-dark.svg">
-  <img src="assets/submissions-light.svg" width="440" loading="lazy" alt="First arXiv submissions among listed papers through 2026-12-14. 2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (8).">
+  <img src="assets/submissions-light.svg" width="440" loading="lazy" alt="First arXiv submissions among listed papers through 2026-12-21. 2026-05 (2), 2026-06 (0), 2026-07 (0), 2026-08 (2), 2026-09 (4), 2026-10 (4), 2026-11 (7), 2026-12 (13).">
 </picture>
 </p>
 <p align="center"><a href="data/README.md#browse-by-update-target">Browse by target</a> · <a href="data/README.md#monthly-counts">Monthly counts</a> · <a href="data/README.md">Counting rules</a> · <a href="data/papers.json">Paper data (JSON)</a></p>
@@ -65,6 +65,7 @@
 <!-- catalog:list -->
 ## 🔥 Updates
 
+- **2026-12-21** — Added 5 papers on harness evolution, reusable skills, and video data curation, bringing the collection to 32 papers.
 - **2026-12-14** — Added 13 papers on agent harness evolution, self-improving video models, and adaptive memory, bringing the collection to 27 papers.
 - **2026-12-04** — Released the initial collection of 14 papers on self-improvement in video understanding.
 
@@ -153,6 +154,21 @@
 - Beyond Detection [\[Paper\]](https://arxiv.org/abs/2612.14314)\
   *Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries*\
   Tharindu&nbsp;Fernando, Clinton&nbsp;Fookes
+- VideoGeneralist [\[Paper\]](https://arxiv.org/abs/2612.23244) [\[Project\]](https://joefioresi718.github.io/VideoGeneralist_webpage/)\
+  *VideoGeneralist: Coding Agents Are Strong Video Reasoners*\
+  Joseph&nbsp;Fioresi, Fabian&nbsp;Caba&nbsp;Heilbron, Shwetha&nbsp;Ram, Mubarak&nbsp;Shah, Pankaj&nbsp;Nathani
+- UW-Evolve [\[Paper\]](https://arxiv.org/abs/2612.23990)\
+  *UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control*\
+  Chenghao&nbsp;Liu, Haoyu&nbsp;Liu, WenKai&nbsp;Zhang, Yilun&nbsp;Sun, Yuanxiang&nbsp;Wang
+- VideoFoundry [\[Paper\]](https://arxiv.org/abs/2612.26190) [\[Project\]](https://mlv.kaist.ac.kr/VideoFoundry/)\
+  *VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation*\
+  Seohyun&nbsp;Lee, Dohwan&nbsp;Ko, Jihwan&nbsp;Park, Jinyoung&nbsp;Park, Sihyeon&nbsp;Kim, Joonmyung&nbsp;Choi, Jaewon&nbsp;Chu, Heera&nbsp;Kim, Noo-ri&nbsp;Kim, Minho&nbsp;Kim, Hyunwoo&nbsp;J.&nbsp;Kim
+- SubtleLens [\[Paper\]](https://arxiv.org/abs/2612.29005) [\[Project\]](https://junjie-chen.info/agentic-behavioral-perception/)\
+  *Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction*\
+  Junjie&nbsp;Chen, Yanbin&nbsp;Hao, Pengyu&nbsp;Liu, Meng&nbsp;Wang
+- VideoAHE [\[Paper\]](https://arxiv.org/abs/2612.30523)\
+  *VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding*\
+  Wenhao&nbsp;Zhang, Jiaqi&nbsp;Ma, Yuxuan&nbsp;Chen, Kuanwei&nbsp;Lin, Ge&nbsp;Li
 
 [Paper index](papers.md)
 <!-- /catalog:list -->

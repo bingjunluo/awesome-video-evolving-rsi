@@ -9,25 +9,27 @@ Each record represents one paper. The order in [papers.json](papers.json) determ
 
 Select a paper to open its method section. Counts use the primary target only. Related papers have a different primary target.
 
-### Agent harness · 12
+### Agent harness · 16
 
-[Video-RSI](https://arxiv.org/html/2609.37950v1#S3.SS4) · [MetaVideoAgent](https://arxiv.org/html/2608.04587v1#S4.SS5) · [VideoHarness-RSI](https://arxiv.org/html/2608.24302v2#S3.SS2) · [Flex-RSI](https://arxiv.org/html/2611.08946v1#S3.SS2) · [VideoEvoHarness](https://arxiv.org/html/2610.15389v1#S3.SS3) · [VideoEvolve (Video Temporal Grounding)](https://arxiv.org/html/2610.01766v1#S3.SS4) · [VideoHarness-SRSI](https://arxiv.org/html/2610.19424v2#S4) · [OmniHarness-RSI](https://arxiv.org/html/2611.32951v1#S3.SS4) · [VidHarness](https://arxiv.org/html/2609.38413v1#S3.SS4) · [VideoHarness-SPACE](https://arxiv.org/html/2612.05546v1#S3.SS4) · [VideoCoEvo](https://arxiv.org/html/2612.01732v1#S3.SS4) · [MORSE](https://arxiv.org/html/2611.30011v1#S3.SS2)
+[Video-RSI](https://arxiv.org/html/2609.37950v1#S3.SS4) · [MetaVideoAgent](https://arxiv.org/html/2608.04587v1#S4.SS5) · [VideoHarness-RSI](https://arxiv.org/html/2608.24302v2#S3.SS2) · [Flex-RSI](https://arxiv.org/html/2611.08946v1#S3.SS2) · [VideoEvoHarness](https://arxiv.org/html/2610.15389v1#S3.SS3) · [VideoEvolve (Video Temporal Grounding)](https://arxiv.org/html/2610.01766v1#S3.SS4) · [VideoHarness-SRSI](https://arxiv.org/html/2610.19424v2#S4) · [OmniHarness-RSI](https://arxiv.org/html/2611.32951v1#S3.SS4) · [VidHarness](https://arxiv.org/html/2609.38413v1#S3.SS4) · [VideoHarness-SPACE](https://arxiv.org/html/2612.05546v1#S3.SS4) · [VideoCoEvo](https://arxiv.org/html/2612.01732v1#S3.SS4) · [MORSE](https://arxiv.org/html/2611.30011v1#S3.SS2) · [UW-Evolve](https://arxiv.org/html/2612.23990v1#S3.SS3) · [VideoFoundry](https://arxiv.org/html/2612.26190v1#S3.SS2) · [SubtleLens](https://arxiv.org/html/2612.29005v1#S4) · [VideoAHE](https://arxiv.org/html/2612.30523v1#S3.SS2)
 
 **Related**  [VCC](https://arxiv.org/html/2612.06693v1#S4.SS3)
 
 ### Model weights · 9
 
-[EvoGround](https://arxiv.org/html/2605.13803v3#S3.SS3) · [RECAST](https://arxiv.org/html/2611.40290v1#S5) · [StreamAPD](https://arxiv.org/html/2612.11333v2#S3.SS2) · [CAMEL](https://arxiv.org/html/2612.12962v1#S3.SS4) · [EvoVid](https://arxiv.org/html/2605.21931v1#S3) · [BiFocal](https://arxiv.org/html/2611.39242v1#S3.SS3) · [VideoEvolve (Memory and Retrieval)](https://arxiv.org/html/2610.10183v1#S3.SS4) · [PAST](https://arxiv.org/html/2612.16794v1#S4.SS2) · [JoyInside-Perception-VL](https://arxiv.org/html/2612.10616v1#S3.SS3)
+[EvoGround](https://arxiv.org/html/2605.13803v3#S3.SS3) · [RECAST](https://arxiv.org/html/2611.40290v1#S5) · [StreamAPD](https://arxiv.org/html/2612.11333v2#S3.SS2) · [CAMEL](https://arxiv.org/html/2612.12962v1#S3.SS4) · [EvoVid](https://arxiv.org/html/2605.21931v1#S3) · [BiFocal](https://arxiv.org/html/2611.39242v1#S3.SS3) · [VideoEvolve (Memory and Retrieval)](https://arxiv.org/html/2610.10183v2#S3.SS4) · [PAST](https://arxiv.org/html/2612.16794v1#S4.SS2) · [JoyInside-Perception-VL](https://arxiv.org/html/2612.10616v1#S3.SS3)
 
 ### Reusable memory · 3
 
 [OmniMemory](https://arxiv.org/html/2612.17453v1#S3.SS2) · [VCC](https://arxiv.org/html/2612.06693v1#S4.SS3) · [Beyond Detection](https://arxiv.org/html/2612.14314v2#S3.SS3)
 
-### Tools & skills · 3
+**Related**  [UW-Evolve](https://arxiv.org/html/2612.23990v1#S3.SS3)
 
-[EvoMem](https://arxiv.org/html/2611.25889v1#Sx3.SSx3) · [VideoResearcher](https://arxiv.org/html/2609.19664v1#S3.SS3) · [EvoVAU](https://arxiv.org/html/2611.33808v1#S3.SS2)
+### Tools & skills · 4
 
-**Related**  [Flex-RSI](https://arxiv.org/html/2611.08946v1#S3.SS2) · [VCC](https://arxiv.org/html/2612.06693v1#S4.SS3) · [MORSE](https://arxiv.org/html/2611.30011v1#S3.SS2)
+[EvoMem](https://arxiv.org/html/2611.25889v1#Sx3.SSx3) · [VideoResearcher](https://arxiv.org/html/2609.19664v1#S3.SS3) · [EvoVAU](https://arxiv.org/html/2611.33808v1#S3.SS2) · [VideoGeneralist](https://arxiv.org/html/2612.23244v1#S3.SS4)
+
+**Related**  [Flex-RSI](https://arxiv.org/html/2611.08946v1#S3.SS2) · [VCC](https://arxiv.org/html/2612.06693v1#S4.SS3) · [MORSE](https://arxiv.org/html/2611.30011v1#S3.SS2) · [UW-Evolve](https://arxiv.org/html/2612.23990v1#S3.SS3) · [SubtleLens](https://arxiv.org/html/2612.29005v1#S4) · [VideoAHE](https://arxiv.org/html/2612.30523v1#S3.SS2)
 <!-- /catalog:targets -->
 
 ## How to read the charts
@@ -57,9 +59,9 @@ The line chart uses each listed paper’s first arXiv submission date in UTC. Th
 | 2026-09 | 4 | 0 | 0 |
 | 2026-10 | 4 | 0 | 0 |
 | 2026-11 | 7 | 0 | 0 |
-| 2026-12 | 8 | 27 | 27 |
+| 2026-12 | 13 | 32 | 32 |
 
-Collection snapshot through **2026-12-14**.
+Collection snapshot through **2026-12-21**.
 <!-- /catalog:months -->
 
 ## Maintaining the collection
